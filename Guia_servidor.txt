@@ -1,0 +1,53 @@
+MAREA NEGRA: RESISTENCIA
+Misión de Arma 3 para subir al servidor
+
+QUÉ ES
+Cooperativa de 3 a 15 jugadores en Altis (16 plazas). Empieza con una operación nocturna contra tropas rusas y sigue con una campaña larga al estilo Antistasi, en la que se conquista la isla zona a zona. La campaña se guarda sola en el servidor, así que se puede jugar en varios días.
+
+MODS OBLIGATORIOS (en el servidor y en todos los jugadores, con la misma versión)
+CBA_A3, id de Steam Workshop 450814997
+ace, id 463939057
+RHSAFRF, id 843425103
+RHSUSAF, id 843577117
+
+MODS OPCIONALES
+LAMBS_Danger.fsm, id 1858075458 (mejora la IA)
+Task Force Arrowhead Radio BETA, id 894678801 (radio por TeamSpeak)
+Si se ponen, mejor que los tenga también todo el mundo.
+
+CÓMO SUBIRLA
+1. Para el servidor.
+2. Copia Marea_Negra_Resistencia.Altis.pbo en la carpeta mpmissions del servidor. No lo descomprimas ni le cambies el nombre.
+3. Instala los mods y comprueba que quedan activados. Si el servidor verifica firmas, copia los .bikey de cada mod en la carpeta keys.
+4. Pon la misión en server.cfg. El nombre va sin .pbo:
+
+persistent = 0;
+class Missions
+{
+    class MareaNegra
+    {
+        template = "Marea_Negra_Resistencia.Altis";
+        difficulty = "Regular";
+        class Params
+        {
+            MN_Partida = 1;
+            MN_Dificultad = 1;
+        };
+    };
+};
+
+Si ya hay un class Missions en el archivo, sustitúyelo, no pongas dos.
+5. Arranca el servidor. También se puede elegir la misión desde el juego, entrando como administrador con #login y la contraseña, y luego #missions.
+
+OPCIONES
+MN_Partida: 1 continúa la partida guardada, 0 empieza desde el principio, 2 va directa a la campaña. Déjalo en 1, porque con 0 o 2 no se carga lo guardado.
+MN_Dificultad: 0 entrenamiento, 1 normal, 2 veterano.
+El resto de opciones se cambian en el lobby.
+
+LA PARTIDA GUARDADA
+Se guarda en el perfil del servidor (el archivo .vars.Arma3Profile). No borres esa carpeta ni cambies el nombre del perfil, y haz una copia de vez en cuando. Si se reinstala el servidor, se pierde.
+La campaña se guarda cada diez minutos y al ganar o perder una zona. La operación del principio no se guarda: hay que jugarla de una vez, así que no programes reinicios automáticos a esas horas.
+
+PARA COMPROBAR QUE VA BIEN
+Al entrar tiene que salir en el chat: Marea Negra: Resistencia, versión 2.
+La versión del 26 de diciembre todavía no se ha probado en un servidor. Si algo falla, pásanos el archivo .rpt más reciente del servidor.
