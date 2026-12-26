@@ -33,7 +33,8 @@ Todas se conservan. Para volver a una, descárgala y ponla en el servidor en lug
 
 | Versión | Estado | Novedades |
 | --- | --- | --- |
-| [26 de diciembre de 2026](versiones/2026-12-26/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | 17 encuentros sin marcar en el mapa, niebla, pueblos que recuerdan lo que hacéis e imagen de carga |
+| [26 de diciembre de 2026, segunda](versiones/2026-12-26-2/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | Equipo inicial de hasta 28 kg con más munición y mira TA31RCO-RMR, sin compañeros de la IA, campaña sin avisos del mando hasta tomar los dos radares y voces con efecto de radio |
+| [26 de diciembre de 2026, primera](versiones/2026-12-26/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | 17 encuentros sin marcar en el mapa, niebla, pueblos que recuerdan lo que hacéis e imagen de carga |
 | [25 de diciembre de 2026](versiones/2026-12-25/Marea_Negra_Resistencia.Altis.pbo) | Jugada en el servidor | Más vigilancia, enemigos con distintos estilos de combate y gente haciendo su vida |
 
 ## Licencia
