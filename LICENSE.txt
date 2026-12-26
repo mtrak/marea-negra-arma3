@@ -1,0 +1,10 @@
+Marea Negra: Resistencia
+Copyright (c) 2026 Raúl (https://github.com/mtrak)
+
+Esta misión se publica con la licencia Arma Public License Share Alike (APL-SA) de Bohemia Interactive.
+This work is licensed under the Arma Public License Share Alike (APL-SA).
+
+Texto completo / Full text:
+https://www.bohemia.net/community/licenses/arma-public-license-share-alike
+
+Los mods necesarios (CBA_A3, ACE3, RHSAFRF y RHSUSAF) no se incluyen aquí y tienen sus propias licencias.

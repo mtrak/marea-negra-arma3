@@ -35,3 +35,7 @@ Todas se conservan. Para volver a una, descárgala y ponla en el servidor en lug
 | --- | --- | --- |
 | [26 de diciembre de 2026](versiones/2026-12-26/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | 17 encuentros sin marcar en el mapa, niebla, pueblos que recuerdan lo que hacéis e imagen de carga |
 | [25 de diciembre de 2026](versiones/2026-12-25/Marea_Negra_Resistencia.Altis.pbo) | Jugada en el servidor | Más vigilancia, enemigos con distintos estilos de combate y gente haciendo su vida |
+
+## Licencia
+
+[Arma Public License Share Alike (APL-SA)](https://www.bohemia.net/community/licenses/arma-public-license-share-alike). En resumen: se puede jugar, compartir y modificar citando al autor, solo para juegos de Arma y sin fines comerciales, y las versiones modificadas se publican con esta misma licencia. Vale el texto completo de la licencia, no este resumen.
