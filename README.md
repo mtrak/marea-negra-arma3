@@ -1,76 +1,38 @@
-# Marea Negra: Resistencia
+# Misiones cooperativas para Arma 3
 
-Misión cooperativa de Arma 3 para 3 a 15 jugadores en Altis. Empieza con una operación nocturna y sigue con una campaña larga que se guarda sola en el servidor.
+Tres misiones largas para jugar en grupo. Las tres guardan la partida.
 
-## Historia
+| Misión | Mapa | Jugadores | Qué hace falta | Descarga |
+| --- | --- | --- | --- | --- |
+| [Marea Negra: Resistencia](marea-negra/README.md) | Altis | 3 a 15 | Mods CBA_A3, ACE3, RHSAFRF y RHSUSAF | [Descargar](https://github.com/mtrak/marea-negra-arma3/raw/main/Marea_Negra_Resistencia.Altis.pbo) |
+| [Sin rastro](sin-rastro/README.md) | Tanoa | 3 a 15 | DLC Apex, sin mods | [Descargar](https://github.com/mtrak/marea-negra-arma3/raw/main/sin-rastro/Sin_Rastro.Tanoa.pbo) |
+| [Sal y Ceniza](sal-y-ceniza/README.md) | Altis | 1 a 15 | Nada más que Arma 3 | [Descargar](https://github.com/mtrak/marea-negra-arma3/raw/main/sal-y-ceniza/Sal_y_Ceniza.Altis.pbo) |
 
-Altis, de madrugada. Tropas rusas han tomado el aeródromo de Molos, en el noreste de la isla. Dentro de un camión guardan un arma química que piensan lanzar al amanecer. Si lo consiguen, la nube cubrirá la costa y los pueblos de alrededor.
+El nombre de cada misión lleva a su página, con la historia sin destripar, los mods, las opciones y las versiones anteriores.
 
-Solo una persona conoce los códigos para desactivarla: Vasilakis, que diseñó el arma, se arrepintió e intentó desertar. No llegó lejos. Ahora está en manos rusas, en algún lugar cerca del aeródromo.
+## De qué va cada una
 
-Al mando está el coronel Viktor Sorokin. No negocia y no hace prisioneros.
+**[Marea Negra: Resistencia](marea-negra/README.md).** Un equipo de Marines salta de noche sobre Altis para encontrar a un científico y desactivar un arma química antes del amanecer. Lo que hagáis esa noche pesa en la campaña que viene después, en la que se conquista la isla zona a zona.
 
-Vosotros sois Sable, un equipo de Marines que salta de noche sobre la zona, sin apoyo aéreo mientras los radares rusos sigan en pie. La mayor Vega dirige la operación por radio.
+**[Sin rastro](sin-rastro/README.md).** Una médica ha desaparecido en un país en guerra. Llegáis como turistas y sin armas, y hay que encontrarla preguntando, siguiendo pistas y ganándose a la gente.
 
-El plan es este:
-1. Saltar en paracaídas donde decida cada jefe de escuadra.
-2. Destruir los dos radares, para que los aviones puedan volver a entrar.
-3. Llegar al puesto de mando y averiguar dónde tienen a Vasilakis.
-4. Rescatar a Vasilakis con vida.
-5. Llegar al aeródromo y desactivar el arma.
-6. Aguantar en la pista hasta que venga el helicóptero.
+**[Sal y Ceniza](sal-y-ceniza/README.md).** Altis lleva dos años cerrada por una epidemia. Hay que buscar, comerciar, levantar una base y sobrevivir entre infectados y saqueadores.
 
-No estaréis solos en la isla. En los pueblos hay vecinos que intentan seguir con su vida. Algunos ayudarán y otros no querrán problemas. Las patrullas rusas recorren montes y carreteras, escuchan, y si alguien da la alarma por radio llegarán más.
+## Cómo se instalan
 
-Eso es lo que sabe Sable antes de saltar. El resto de la historia se descubre jugando, y lo que hagáis esa noche pesará en lo que venga después.
+Para entrar en un servidor que ya tenga la misión no hace falta descargar nada de aquí: basta con llevar los mismos mods que el servidor.
 
-## Novedades
+- **En un servidor:** copia el archivo `.pbo` en la carpeta `mpmissions`, sin descomprimirlo ni cambiarle el nombre.
+- **Por vuestra cuenta:** quien aloja lo copia en la carpeta `MPMissions` de la instalación de Arma 3 y crea la partida desde Multijugador, Explorador de servidores, Crear servidor.
 
-Cambios de la última versión respecto a la del 25 de diciembre:
+La [guía del servidor](Guia_servidor.txt) de Marea Negra explica con más detalle el `server.cfg` y las partidas guardadas.
 
-- **Encuentros:** 17 situaciones repartidas por la isla, sin marcar en el mapa. Lo que ganéis depende de lo que hagáis allí.
-- **Pueblos:** los vecinos recuerdan si los ayudáis o les traéis problemas.
-- **Niebla:** a ratos entra un banco que tapa la vista y deja los drones en tierra.
-- **Equipo inicial:** hasta 28 kg, con más munición en casi todos los puestos y mira TA31RCO-RMR. El médico, el ametrallador y el antitanque llevan algo menos que antes.
-- **Sin compañeros de la IA:** los puestos libres se quedan vacíos, también en un jugador.
-- **Radio:** las voces suenan a radio, con ruido y chasquido, y en la campaña hay menos avisos.
-- **Imagen de carga** al entrar en la misión.
+## Estado
 
-## Jugadores
-
-Para entrar en un servidor que ya la tenga no hace falta descargar nada de aquí: el juego baja la misión al conectarse. Solo hay que tener activados estos mods:
-
-- [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
-- [ACE3](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057)
-- [RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
-- [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
-
-## Jugarla por vuestra cuenta
-
-No hace falta un servidor: uno de vosotros la aloja desde el juego y los demás se unen. Todos necesitan los mods de arriba.
-
-1. Quien aloja descarga [la última versión](../../raw/main/Marea_Negra_Resistencia.Altis.pbo) y la copia en la carpeta `MPMissions` de la instalación de Arma 3 (en Steam: clic derecho en el juego, Administrar, Ver archivos locales).
-2. En el juego: Multijugador, Explorador de servidores, Crear servidor, mapa Altis y Marea Negra: Resistencia.
-3. Para que entren amigos por internet puede hacer falta abrir puertos en el router de quien aloja.
-
-La partida se guarda en el perfil de Arma de quien aloja. Si aloja otro, empieza la suya.
-
-## Servidor
-
-1. Descarga [la última versión](../../raw/main/Marea_Negra_Resistencia.Altis.pbo). Este enlace no cambia al actualizar.
-2. Cópiala en la carpeta `mpmissions` del servidor, sin descomprimirla ni cambiarle el nombre.
-3. El resto está en la [guía del servidor](Guia_servidor.txt).
-
-## Versiones
-
-Todas se conservan. Para volver a una, descárgala y ponla en el servidor en lugar de la otra.
-
-| Versión | Estado | Novedades |
-| --- | --- | --- |
-| [26 de diciembre de 2026, segunda](versiones/2026-12-26-2/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | Equipo inicial de hasta 28 kg con más munición y mira TA31RCO-RMR, sin compañeros de la IA, menos avisos por radio en la campaña y voces con efecto de radio |
-| [26 de diciembre de 2026, primera](versiones/2026-12-26/Marea_Negra_Resistencia.Altis.pbo) | Sin probar en Arma | 17 encuentros sin marcar en el mapa, niebla, pueblos que recuerdan lo que hacéis e imagen de carga |
-| [25 de diciembre de 2026](versiones/2026-12-25/Marea_Negra_Resistencia.Altis.pbo) | Jugada en el servidor | Más vigilancia, enemigos con distintos estilos de combate y gente haciendo su vida |
+En la tabla de versiones de cada misión pone cuáles se han jugado y cuáles están sin probar en Arma.
 
 ## Licencia
 
-[Arma Public License Share Alike (APL-SA)](https://www.bohemia.net/community/licenses/arma-public-license-share-alike). En resumen: se puede jugar, compartir y modificar citando al autor, solo para juegos de Arma y sin fines comerciales, y las versiones modificadas se publican con esta misma licencia. Vale el texto completo de la licencia, no este resumen.
+Marea Negra: Resistencia se publica con la [Arma Public License Share Alike (APL-SA)](https://www.bohemia.net/community/licenses/arma-public-license-share-alike). En resumen: se puede jugar, compartir y modificar citando al autor, solo para juegos de Arma y sin fines comerciales, y las versiones modificadas se publican con esta misma licencia. Vale el texto completo de la licencia, no este resumen.
+
+Sin rastro y Sal y Ceniza se pueden descargar y jugar. Todavía no tienen una licencia para modificarlas o volver a publicarlas.
