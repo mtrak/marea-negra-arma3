@@ -63,3 +63,5 @@ Se guarda en el perfil de Arma del servidor, o de quien aloje, con cada pista y 
 | [5.0](versiones/5.0/Sin_Rastro.Tanoa.pbo), 27 de diciembre de 2026 | Jugada | Campaña completa, con varios finales y voces |
 
 [Volver a todas las misiones](../README.md)
+
+Licencia: [APL-SA](../LICENSE.txt).

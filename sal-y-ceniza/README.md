@@ -59,3 +59,5 @@ Se guarda cada cinco minutos en el perfil de Arma del servidor, o de quien aloje
 | [1.1](versiones/1.1/Sal_y_Ceniza.Altis.pbo), 27 de diciembre de 2026 | Sin probar en Arma | Primera publicada |
 
 [Volver a todas las misiones](../README.md)
+
+Licencia: [APL-SA](../LICENSE.txt).

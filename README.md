@@ -33,6 +33,4 @@ En la tabla de versiones de cada misión pone cuáles se han jugado y cuáles es
 
 ## Licencia
 
-Marea Negra: Resistencia se publica con la [Arma Public License Share Alike (APL-SA)](https://www.bohemia.net/community/licenses/arma-public-license-share-alike). En resumen: se puede jugar, compartir y modificar citando al autor, solo para juegos de Arma y sin fines comerciales, y las versiones modificadas se publican con esta misma licencia. Vale el texto completo de la licencia, no este resumen.
-
-Sin rastro y Sal y Ceniza se pueden descargar y jugar. Todavía no tienen una licencia para modificarlas o volver a publicarlas.
+Las tres misiones se publican con la [Arma Public License Share Alike (APL-SA)](https://www.bohemia.net/community/licenses/arma-public-license-share-alike). En resumen: se puede jugar, compartir y modificar citando al autor, solo para juegos de Arma y sin fines comerciales, y las versiones modificadas se publican con esta misma licencia. Vale el texto completo de la licencia, no este resumen.
